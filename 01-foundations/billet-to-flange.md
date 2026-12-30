@@ -1,0 +1,22 @@
+# What happens to a billet?
+
+**Ask the plant head** — “Could we follow one flange from cut steel to the part your customer buys?”
+
+A flange is a rim or disc used to join components. Imagine a steel disc with a central opening and a ring of bolt holes. Ask which features are formed during forging and which are machined later.
+
+## One possible hot forging route
+
+| Stage | What changes | What to ask |
+| --- | --- | --- |
+| Cutting | A bar becomes short pieces called billets in this example. | What is the target cut weight? |
+| Heating | The steel stays solid and becomes easier to deform. | Where is temperature recorded? |
+| Preforming | An initial shape distributes metal for the final impression. | Which features need extra material? |
+| Finish forging | Shaped tools called dies guide metal flow. A hammer delivers blows. A press applies force through its stroke. | Which machine forms this family and why? |
+| Trimming | Excess metal around the die joint is removed. | Is trim scrap weighed separately? |
+| Finishing | The specified route may include heat treatment, cleaning, turning, drilling and inspection. | At which stage does the customer accept the part? |
+
+A hammer and a press can serve different product families. Confirm the actual route before drawing them in sequence. Ask to compare a cut billet, trimmed forging and machined part side by side.
+
+**Check yourself** — If someone says “we make a 4 kg flange”, which of those three weights do they mean?
+
+[Next — flash](flash.md) · [Engineering references](../05-reference/sources.md)
