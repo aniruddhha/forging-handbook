@@ -28,4 +28,6 @@ A fictional plant makes flanges and shafts. The owner is considering another for
 
 **What to verify next** — Ask to see next month’s lathe schedule and the records behind the accepted production rate. Confirm how much setup time the order needs and whether another lathe approved for the part has free hours. Another press would leave this turning shortfall in place.
 
-[Review capacity](../02-plant-visits/plant-head.md) · [Reading map](../README.md)
+---
+
+[← Previous: Contribution per hour](../03-economics/contribution.md) · [Next: Engineering answers →](../05-reference/sources.md)

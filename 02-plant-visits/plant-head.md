@@ -12,4 +12,8 @@ Comparable monthly output of 1,400 tonnes against a stated capacity of 2,000 ton
 
 Before calling 600 tonnes a missed opportunity, check demand, product mix and the downstream operation that must process the extra work.
 
-[Try the case](../04-case-studies/flange-plant.md) · [First visit](first-visit.md)
+See the [flange plant case](../04-case-studies/flange-plant.md) for an example of how to check machining capacity.
+
+---
+
+[← Previous: First plant visit](first-visit.md) · [Next: Shift supervisor →](supervisor.md)

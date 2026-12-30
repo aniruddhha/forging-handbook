@@ -2,7 +2,7 @@
 
 **First visit tomorrow?** Start with [the field guide](02-plant-visits/first-visit.md). Pick one component and follow it from incoming steel to dispatch.
 
-**Learning from scratch?** Read the questions in order. The answers and calculations are on the linked pages. All plant figures in this handbook are fictional.
+**Learning from scratch?** Start with the first question and use **Next** at the foot of each page. The handbook gives you the answers, calculations and engineering takeaways on the page. All plant figures are fictional.
 
 ## Reading map
 
@@ -29,7 +29,7 @@
 
 ### 5. Where can I check a term or technical claim?
 
-- [Sources and shop-floor terms](05-reference/sources.md)
+- [Engineering answers and shop-floor terms](05-reference/sources.md)
 
 ## Ask Codex or Claude Code
 
@@ -40,3 +40,7 @@ Open this repository and try one prompt.
 - “I have ten minutes with the owner. Pick three questions and explain what each answer would change.”
 
 [Contribute a lesson](CONTRIBUTING.md) · [Codex guidance](AGENTS.md) · [Claude Code guidance](CLAUDE.md)
+
+---
+
+[← Previous: Engineering answers](05-reference/sources.md) · [Next: Billet to flange →](01-foundations/billet-to-flange.md)

@@ -21,4 +21,6 @@ A hammer and a press can serve different product families. Confirm the actual ro
 
 “We make a 4 kg flange” could refer to the cut billet, the trimmed forging or the machined part. If the plant head means the trimmed forging, ask for the cut weight from the same batch before calculating yield. Ask to see all three weights on the route sheet or weighing records.
 
-[Next — flash](flash.md) · [Engineering references](../05-reference/sources.md)
+---
+
+[← Previous: Reading map](../README.md) · [Next: Why flash exists →](flash.md)

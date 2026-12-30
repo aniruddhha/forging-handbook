@@ -14,4 +14,6 @@ Read back one observation, one possible explanation and one missing record. For 
 
 Keep any actual notes in an approved private location. Share only anonymised lessons cleared for publication.
 
-[Reading map](../README.md)
+---
+
+[← Previous: Why flash exists](../01-foundations/flash.md) · [Next: Plant head →](plant-head.md)

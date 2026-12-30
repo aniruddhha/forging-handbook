@@ -12,4 +12,6 @@ Suppose the last good part came at 10:00, the trial piece at 10:25 and approval 
 
 A buffer of parts can keep the next machine running. Check whether the line caught up by dispatch time.
 
-[First visit](first-visit.md)
+---
+
+[← Previous: Plant head](plant-head.md) · [Next: Owner →](owner.md)

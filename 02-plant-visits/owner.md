@@ -12,4 +12,8 @@ Start with a business decision. Let the owner decide how much financial detail t
 
 A scarce hour can earn different amounts on different jobs. Ask for a relative comparison if prices are sensitive. Count a recovered hour once unless separate benefits can be demonstrated.
 
-[Work through the numbers](../03-economics/contribution.md) · [First visit](first-visit.md)
+See [contribution per hour](../03-economics/contribution.md) for a worked comparison of two orders competing for the same machine.
+
+---
+
+[← Previous: Shift supervisor](supervisor.md) · [Next: Material yield →](../03-economics/yield.md)

@@ -12,4 +12,8 @@ If the engineer points to a difficult corner, ask whether underfill has appeared
 
 A lighter billet may reduce purchases. A rise in rejected forgings could erase the saving. Compare costs per accepted piece before drawing a conclusion. Tooling or process changes require the plant's engineering review.
 
-[Material economics](../03-economics/yield.md) · [FIA guide](../05-reference/sources.md)
+See [material economics](../03-economics/yield.md) for a worked example of the saving after accounting for scrap revenue.
+
+---
+
+[← Previous: Billet to flange](billet-to-flange.md) · [Next: First plant visit →](../02-plant-visits/first-visit.md)

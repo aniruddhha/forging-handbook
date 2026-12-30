@@ -18,4 +18,6 @@ Suppose a validated change saves 0.10 kg of steel per accepted part and removes 
 
 This assumes unchanged quality, tooling and processing costs. Ask what changed in the trial before treating it as recurring savings.
 
-[Why flash exists](../01-foundations/flash.md) · [Reading map](../README.md)
+---
+
+[← Previous: Owner](../02-plant-visits/owner.md) · [Next: Contribution per hour →](contribution.md)
