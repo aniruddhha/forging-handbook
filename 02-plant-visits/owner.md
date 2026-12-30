@@ -8,7 +8,7 @@ Start with a business decision. Let the owner decide how much financial detail t
 | What makes that family attractive? | “Better margin per piece.” | How many accepted pieces do you get per hour at that operation? |
 | What happens when delivery slips? | “We run Sundays.” | Would recovering weekday hours save overtime or allow more shipments? |
 
-## Concept
+## What would one recovered hour buy?
 
 A scarce hour can earn different amounts on different jobs. Ask for a relative comparison if prices are sensitive. Count a recovered hour once unless separate benefits can be demonstrated.
 

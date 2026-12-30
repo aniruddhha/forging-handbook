@@ -2,28 +2,40 @@
 
 **First visit tomorrow?** Start with [the field guide](02-plant-visits/first-visit.md). Pick one component and follow it from incoming steel to dispatch.
 
-**Learning from scratch?** Begin with [What happens to a billet?](01-foundations/billet-to-flange.md). Then try the questions below. All plant figures in this handbook are fictional.
+**Learning from scratch?** Read the questions in order. The answers and calculations are on the linked pages. All plant figures in this handbook are fictional.
 
 ## Reading map
 
-| Question | Read |
-| --- | --- |
-| What do the hammer, press and dies do? | [Billet to flange](01-foundations/billet-to-flange.md) |
-| Why do we trim off metal we paid for? | [Flash and die filling](01-foundations/flash.md) |
-| Who should I ask first? | [First visit](02-plant-visits/first-visit.md) |
-| Which orders are worth taking? | [Owner](02-plant-visits/owner.md) |
-| What limits monthly output? | [Plant head](02-plant-visits/plant-head.md) |
-| What happened during the shift? | [Shift supervisor](02-plant-visits/supervisor.md) |
-| What does a yield improvement save? | [Material economics](03-economics/yield.md) |
-| Which job earns more per scarce hour? | [Contribution](03-economics/contribution.md) |
-| Can a plant at 70% utilisation still have a queue? | [Flange plant case](04-case-studies/flange-plant.md) |
-| Where can I check the engineering? | [Sources and terminology](05-reference/sources.md) |
+### 1. How is a forging made?
+
+- [What happens to the steel between cutting and dispatch?](01-foundations/billet-to-flange.md)
+- [Why do we trim off metal we paid for?](01-foundations/flash.md)
+
+### 2. What questions should I ask on the floor?
+
+- [Who should I ask first, and how do I close the visit?](02-plant-visits/first-visit.md)
+- [Plant head — What does monthly capacity mean for this part?](02-plant-visits/plant-head.md)
+- [Shift supervisor — Where did the time go?](02-plant-visits/supervisor.md)
+- [Owner — What would the business gain from another hour?](02-plant-visits/owner.md)
+
+### 3. How do I turn the answers into numbers?
+
+- [What does a yield improvement save per accepted part?](03-economics/yield.md)
+- [Which order earns more in the hours actually available?](03-economics/contribution.md)
+
+### 4. How do I test a claim about a bottleneck?
+
+- [Would another press help a plant running at 70% utilisation?](04-case-studies/flange-plant.md)
+
+### 5. Where can I check a term or technical claim?
+
+- [Sources and shop-floor terms](05-reference/sources.md)
 
 ## Ask Codex or Claude Code
 
 Open this repository and try one prompt.
 
-- “Teach me forging from zero using the billet-to-flange page. Ask one question and wait.”
+- “Walk me through the reading map. Give me each plant question, a fictional answer, what it means, and what I should ask next.”
 - “Play the shift supervisor in the flange case. Give me one clue at a time. Challenge my diagnosis.”
 - “I have ten minutes with the owner. Pick three questions and explain what each answer would change.”
 

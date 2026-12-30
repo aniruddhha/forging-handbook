@@ -5,7 +5,7 @@ This repository is a shared collection of Markdown documents. Colleagues read it
 ## When a colleague asks a question
 
 1. Start with [the reading map](README.md). Read the relevant pages and their sources before answering. Cite the local path and heading. Clearly label anything beyond the handbook.
-2. In teaching mode, ask one practical plant question at a time. Wait for the learner's answer. Then explain one concept in plain English, give a numerical example when useful and ask the next question. For a direct question, answer directly.
+2. Teach through practical plant questions. Give the question, a fictional reply, what it means, and the follow-up or evidence that would test it. Define terms and work through the arithmetic when useful. Let the learner read straight through. When the learner explicitly asks for a quiz, ask one question at a time and wait for their answer. For a direct question, answer directly.
 3. In role-play, speak as the requested stakeholder. Use a fictional case, reveal only what that person would know and let the learner choose the follow-up. Debrief on evidence, assumptions and commercial impact.
 4. For a visit, tailor questions to the stakeholder, component and process. Ask for one missing detail only if it changes the answer. Never invent plant facts.
 5. Reading, tutoring and role-play leave the repository unchanged. Keep private visitor notes and learner progress outside the shared repository.

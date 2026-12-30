@@ -11,6 +11,8 @@ Contribution per piece is the selling price less costs that vary with that sale.
 
 B earns ₹480 more per constrained hour despite earning less per piece. This comparison assumes available demand, similar setup effects and no conflicting delivery obligations. Contribution still has to cover fixed costs.
 
-**Follow-up** — If B needs an extra hour of setup for a four-hour slot, it earns 3 × ₹2,880 = ₹8,640. A earns 4 × ₹2,400 = ₹9,600 if it can start immediately. The decision reverses.
+## Which job wins after setup time?
+
+If B needs an extra hour of setup for a four-hour slot, it earns 3 × ₹2,880 = ₹8,640. A earns 4 × ₹2,400 = ₹9,600 if it can start immediately. A earns ₹960 more in that slot. Ask for the planned setup time and the accepted production rate for both jobs.
 
 [Owner questions](../02-plant-visits/owner.md)

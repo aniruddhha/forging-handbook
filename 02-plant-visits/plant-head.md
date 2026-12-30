@@ -6,7 +6,7 @@
 | How was monthly capacity calculated? | “Two thousand tonnes on three shifts.” | Which product mix and weighing stage were assumed? |
 | Where does output fall short of confirmed orders? | “Machining is always full.” | Which machine group, and how many hours are already committed? |
 
-## Concept
+## Does 70% utilisation tell you how much more you can ship?
 
 Comparable monthly output of 1,400 tonnes against a stated capacity of 2,000 tonnes gives 70% utilisation. If capacity counts steel charged and output counts machined parts, the ratio mixes production activity and material loss.
 

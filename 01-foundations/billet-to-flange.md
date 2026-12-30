@@ -17,6 +17,8 @@ A flange is a rim or disc used to join components. Imagine a steel disc with a c
 
 A hammer and a press can serve different product families. Confirm the actual route before drawing them in sequence. Ask to compare a cut billet, trimmed forging and machined part side by side.
 
-**Check yourself** — If someone says “we make a 4 kg flange”, which of those three weights do they mean?
+## What does a 4 kg flange weigh at each stage?
+
+“We make a 4 kg flange” could refer to the cut billet, the trimmed forging or the machined part. If the plant head means the trimmed forging, ask for the cut weight from the same batch before calculating yield. Ask to see all three weights on the route sheet or weighing records.
 
 [Next — flash](flash.md) · [Engineering references](../05-reference/sources.md)
