@@ -4,7 +4,7 @@ Ask the host which areas you can enter, what protective equipment is required an
 
 ## Who should I ask first?
 
-1. [Plant head](plant-head.md) — “Which high-volume part could we follow today?” Record the product family and the point at which output is weighed.
+1. [Plant head](plant-head.md) — “Which high-volume part could we follow today?” Record the [product family](../05-reference/sources.md#terms-used-here) and the point at which output is weighed.
 2. [Supervisor](supervisor.md) — “Could you walk me through the last shift when this part missed target?” Reconstruct one event.
 3. [Owner](owner.md) — “If that delay disappeared, what would improve commercially?” Ask whether the gain would be additional sales, less overtime or shorter lead time.
 

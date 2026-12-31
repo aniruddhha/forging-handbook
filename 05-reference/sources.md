@@ -19,6 +19,7 @@ The metal pushed into the narrow gap has more resistance to flow there. That res
 | Billet | A cut piece of stock entering the example forging process |
 | Die impression | The shaped recess that guides the metal |
 | Flash | Metal squeezed into the gap around the impression |
+| Product family (part family) | Parts grouped because they follow similar production steps and share equipment |
 | Yield | Accepted output mass divided by input mass across a stated boundary |
 | Constraint | The resource or condition limiting the result under discussion |
 | Contribution | Sales revenue less associated variable costs |
@@ -32,6 +33,7 @@ The financial examples use invented inputs for arithmetic practice.
 - Forging Industry Association, [Glossary of forging terms](https://www.forging.org/Common/Uploaded%20files/Design%20Engineering%20Center/Glossary%20of%20terms%206968195165.pdf#page=8), entries for flash and flash land.
 - NPTEL, [Design for Forging, Module 4, Lecture 7](https://archive.nptel.ac.in/content/storage2/courses/107103012/module4/lec7.pdf), opening paragraphs for hammer and press loading.
 - NPTEL, [Design for Bulk Deformation Processes, Lecture 3](https://archive.nptel.ac.in/content/storage2/courses/112101005/modules/lec3-3/1.3.html), the comparison of open-die, impression-die and flashless forging.
+- Lean Enterprise Institute, [Product Family](https://www.lean.org/lexicon-terms/product-family/), on grouping variants by shared processing steps and equipment.
 
 </details>
 

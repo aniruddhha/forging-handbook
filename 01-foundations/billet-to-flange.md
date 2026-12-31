@@ -4,6 +4,10 @@
 
 A flange is a rim or disc used to join components. Imagine a steel disc with a central opening and a ring of bolt holes. Ask which features are formed during forging and which are machined later.
 
+A **product family** is a group of parts that go through similar production steps and use much of the same equipment. For example, 100 mm and 150 mm flanges might belong to one family if both run on the same forging press and lathe group, even if they have different part numbers and use different dies. If the larger flange needs a different press or machining route, the plant may group it separately for capacity planning.
+
+**What to ask next** — “Which part numbers do you group together, and which machines do they share?” Compare their route sheets, which list the production steps and equipment for each part.
+
 ## One possible hot forging route
 
 | Stage | What changes | What to ask |
