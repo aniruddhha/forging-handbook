@@ -20,4 +20,4 @@ This assumes unchanged quality, tooling and processing costs. Ask what changed i
 
 ---
 
-[← Previous: Owner](../02-plant-visits/owner.md) · [Next: Contribution per hour →](contribution.md)
+[← Previous: Operational maturity](../02-plant-visits/operational-maturity.md) · [Next: Contribution per hour →](contribution.md)
