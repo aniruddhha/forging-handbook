@@ -16,4 +16,4 @@ See [contribution per hour](../03-economics/contribution.md) for a worked compar
 
 ---
 
-[← Previous: Shift supervisor](supervisor.md) · [Next: Material yield →](../03-economics/yield.md)
+[← Previous: Shift supervisor](supervisor.md) · [Next: Operational maturity →](operational-maturity.md)

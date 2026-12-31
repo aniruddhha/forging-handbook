@@ -17,6 +17,7 @@
 - [Plant head — What does monthly capacity mean for this part?](02-plant-visits/plant-head.md)
 - [Shift supervisor — Where did the time go?](02-plant-visits/supervisor.md)
 - [Owner — What would the business gain from another hour?](02-plant-visits/owner.md)
+- [How mature are a forging plant’s operations?](02-plant-visits/operational-maturity.md)
 
 ### 3. How do I turn the answers into numbers?
 
